@@ -1,3 +1,4 @@
 == Testing it
 
-TODO.
+NOTE: Qualquer um pode editar este wiki. Este espaço foi concebido para
+concentrar materiais complementares sobre os assuntos estudados.
