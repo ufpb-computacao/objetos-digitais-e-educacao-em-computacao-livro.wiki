@@ -18,7 +18,6 @@ PRESIDÊNCIA DO CONSELHO DE MINISTROS] (especifica inclusive os formatos de arqu
 
 - http://www.governoeletronico.gov.br/acoes-e-projetos/e-ping-padroes-de-interoperabilidade/o-que-e-interoperabilidade[A arquitetura ePING (Padrões de Interoperabilidade de Governo Eletrônico)]
 
-
 - http://www.softwarepublico.gov.br/5cqualibr/xowiki/Interoperabilidade-Tecnica[Interoperabilidade Técnica]  - softwarepublico
 
 - http://www.softwarepublico.gov.br/5cqualibr/xowiki/Interoperabilidade[Interoperabilidade no Contexto do Software Público Brasileiro] - softwarepublico
