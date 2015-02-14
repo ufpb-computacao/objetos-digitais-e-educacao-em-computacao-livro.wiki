@@ -2,6 +2,34 @@
 
 === Características dos OAD
 
+==== Reusabilidade
+
+NOTE: Qualquer um pode editar este wiki. Este espaço foi concebido para
+concentrar materiais complementares sobre o assunto estudado.
+
+- Este tópico ainda não foi editado, você pode ser o primeiro!
+
+==== Granularidade
+
+NOTE: Qualquer um pode editar este wiki. Este espaço foi concebido para
+concentrar materiais complementares sobre o assunto estudado.
+
+- Este tópico ainda não foi editado, você pode ser o primeiro!
+
+==== Acessibilidade
+
+NOTE: Qualquer um pode editar este wiki. Este espaço foi concebido para
+concentrar materiais complementares sobre o assunto estudado.
+
+- Este tópico ainda não foi editado, você pode ser o primeiro!
+
+==== Durabilidade
+
+NOTE: Qualquer um pode editar este wiki. Este espaço foi concebido para
+concentrar materiais complementares sobre o assunto estudado.
+
+- Este tópico ainda não foi editado, você pode ser o primeiro!
+
 ==== Interoperabilidade
 
 NOTE: Qualquer um pode editar este wiki. Este espaço foi concebido para
@@ -9,9 +37,7 @@ concentrar materiais complementares sobre o assunto estudado.
 
 Para aprofundar seu estudo você pode consultar:
 
-- http://www.tecmundo.com.br/android/42556-android-como-instalar-e-usar-o-flash-player.htm[os plugins do flash não estão disponíveis nos dispositivos móveis atuais].
-
-- http://pt.wikipedia.org/wiki/Interoperabilidade[Wikipédia]
+- http://pt.wikipedia.org/wiki/Interoperabilidade[Interoperabilidade na Wikipédia]
 
 - http://www.governoeletronico.gov.br/interoperabilidade[O que é Interoperabilidade?] - governoeletronico
 
@@ -24,3 +50,5 @@ PRESIDÊNCIA DO CONSELHO DE MINISTROS] (especifica inclusive os formatos de arqu
 - http://www.softwarepublico.gov.br/5cqualibr/xowiki/Interoperabilidade-Tecnica[Interoperabilidade Técnica]  - softwarepublico
 
 - http://www.softwarepublico.gov.br/5cqualibr/xowiki/Interoperabilidade[Interoperabilidade no Contexto do Software Público Brasileiro] - softwarepublico
+
+- http://www.tecmundo.com.br/android/42556-android-como-instalar-e-usar-o-flash-player.htm[os plugins do flash não estão disponíveis nos dispositivos móveis atuais].
