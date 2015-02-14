@@ -1,0 +1,43 @@
+=== Características dos OAD
+
+.Questões a serem respondidas
+****
+. Um OAD pode ser escolhido com base em quais características?
+. Todos os OADs possuem estas características?
+****
+
+==== Reusabilidade
+
+TODO.
+
+==== Granularidade
+
+(((Granularidade)))
+
+TODO.
+
+==== Acessibilidade
+
+(((Acessibilidade)))
+
+TODO.
+
+==== Durabilidade
+
+(((Durabilidade)))
+
+TODO.
+
+==== Interoperabilidade
+
+(((Interoperabilidade)))
+
+- http://www.tecmundo.com.br/android/42556-android-como-instalar-e-usar-o-flash-player.htm[os plugins do flash não estão disponíveis nos dispositivos móveis atuais].
+
+==== Atividades
+
+TODO.
+
+
+
+
