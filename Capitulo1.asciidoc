@@ -16,7 +16,7 @@
 Diário da República, 1.ª série — N.º 216 — 8 de novembro de 2012
 PRESIDÊNCIA DO CONSELHO DE MINISTROS] (especifica inclusive os formatos de arquivos desejados)
 
-- http://www.governoeletronico.gov.br/acoes-e-projetos/e-ping-padroes-de-interoperabilidade/o-que-e-interoperabilidade
+- http://www.governoeletronico.gov.br/acoes-e-projetos/e-ping-padroes-de-interoperabilidade/o-que-e-interoperabilidade[A arquitetura ePING (Padrões de Interoperabilidade de Governo Eletrônico)]
 
 
 - http://www.softwarepublico.gov.br/5cqualibr/xowiki/Interoperabilidade-Tecnica[Interoperabilidade Técnica]  - softwarepublico
