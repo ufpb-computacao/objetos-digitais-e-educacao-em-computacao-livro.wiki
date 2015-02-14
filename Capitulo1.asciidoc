@@ -2,4 +2,8 @@
 
 === Características dos OAD
 
-TODO.
+==== Interoperabilidade
+
+(((Interoperabilidade)))
+
+- http://www.tecmundo.com.br/android/42556-android-como-instalar-e-usar-o-flash-player.htm[os plugins do flash não estão disponíveis nos dispositivos móveis atuais].
