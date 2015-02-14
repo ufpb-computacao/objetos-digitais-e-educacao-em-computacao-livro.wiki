@@ -7,28 +7,32 @@
 NOTE: Qualquer um pode editar este wiki. Este espaço foi concebido para
 concentrar materiais complementares sobre o assunto estudado.
 
-- Este tópico ainda não foi editado, você pode ser o primeiro!
+- http://ref.scielo.org/3gd7ts[Os objetos educacionais, os metadados e os repositórios na sociedade da informação] - artigo
+
 
 ==== Granularidade
 
 NOTE: Qualquer um pode editar este wiki. Este espaço foi concebido para
 concentrar materiais complementares sobre o assunto estudado.
 
-- Este tópico ainda não foi editado, você pode ser o primeiro!
+- http://ref.scielo.org/3gd7ts[Os objetos educacionais, os metadados e os repositórios na sociedade da informação] - artigo
+
 
 ==== Acessibilidade
 
 NOTE: Qualquer um pode editar este wiki. Este espaço foi concebido para
 concentrar materiais complementares sobre o assunto estudado.
 
-- Este tópico ainda não foi editado, você pode ser o primeiro!
+- http://ref.scielo.org/3gd7ts[Os objetos educacionais, os metadados e os repositórios na sociedade da informação] - artigo
+
 
 ==== Durabilidade
 
 NOTE: Qualquer um pode editar este wiki. Este espaço foi concebido para
 concentrar materiais complementares sobre o assunto estudado.
 
-- Este tópico ainda não foi editado, você pode ser o primeiro!
+- http://ref.scielo.org/3gd7ts[Os objetos educacionais, os metadados e os repositórios na sociedade da informação] - artigo
+
 
 ==== Interoperabilidade
 
@@ -38,6 +42,8 @@ concentrar materiais complementares sobre o assunto estudado.
 Para aprofundar seu estudo você pode consultar:
 
 - http://pt.wikipedia.org/wiki/Interoperabilidade[Interoperabilidade na Wikipédia]
+
+- http://ref.scielo.org/3gd7ts[Os objetos educacionais, os metadados e os repositórios na sociedade da informação] - artigo
 
 - http://www.governoeletronico.gov.br/interoperabilidade[O que é Interoperabilidade?] - governoeletronico
 
