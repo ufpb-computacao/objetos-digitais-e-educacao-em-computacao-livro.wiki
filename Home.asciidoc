@@ -1,5 +1,3 @@
 Bem vindo ao wiki objetos-digitais-e-educacao-em-computacao-livro!
 
-== Capítulo 1
-
 - https://github.com/edusantana/objetos-digitais-e-educacao-em-computacao-livro/wiki/Caracteristicas-dos-OA[Caracteristicas dos OAD]
