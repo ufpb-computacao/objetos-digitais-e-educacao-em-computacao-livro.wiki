@@ -4,7 +4,10 @@
 
 ==== Interoperabilidade
 
-(((Interoperabilidade)))
+NOTE: Qualquer um pode editar este wiki. Este espaço foi concebido para
+concentrar materiais complementares sobre o assunto estudado.
+
+Para aprofundar seu estudo você pode consultar:
 
 - http://www.tecmundo.com.br/android/42556-android-como-instalar-e-usar-o-flash-player.htm[os plugins do flash não estão disponíveis nos dispositivos móveis atuais].
 
