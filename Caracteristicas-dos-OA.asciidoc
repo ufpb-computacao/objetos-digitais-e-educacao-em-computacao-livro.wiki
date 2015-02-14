@@ -4,40 +4,25 @@
 
 ==== Reusabilidade
 
-NOTE: Qualquer um pode editar este wiki. Este espaço foi concebido para
-concentrar materiais complementares sobre o assunto estudado.
-
 - http://ref.scielo.org/3gd7ts[Os objetos educacionais, os metadados e os repositórios na sociedade da informação] - artigo
 
 
 ==== Granularidade
-
-NOTE: Qualquer um pode editar este wiki. Este espaço foi concebido para
-concentrar materiais complementares sobre o assunto estudado.
 
 - http://ref.scielo.org/3gd7ts[Os objetos educacionais, os metadados e os repositórios na sociedade da informação] - artigo
 
 
 ==== Acessibilidade
 
-NOTE: Qualquer um pode editar este wiki. Este espaço foi concebido para
-concentrar materiais complementares sobre o assunto estudado.
-
 - http://ref.scielo.org/3gd7ts[Os objetos educacionais, os metadados e os repositórios na sociedade da informação] - artigo
 
 
 ==== Durabilidade
 
-NOTE: Qualquer um pode editar este wiki. Este espaço foi concebido para
-concentrar materiais complementares sobre o assunto estudado.
-
 - http://ref.scielo.org/3gd7ts[Os objetos educacionais, os metadados e os repositórios na sociedade da informação] - artigo
 
 
 ==== Interoperabilidade
-
-NOTE: Qualquer um pode editar este wiki. Este espaço foi concebido para
-concentrar materiais complementares sobre o assunto estudado.
 
 Para aprofundar seu estudo você pode consultar:
 
