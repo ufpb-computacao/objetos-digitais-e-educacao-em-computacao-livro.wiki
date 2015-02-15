@@ -2,6 +2,8 @@
 
 === Características dos OAD
 
+- http://www.br-ie.org/pub/index.php/rbie/article/download/1280/1133[Utilização de Objetos de Aprendizagem Abertos SCORM para dar suporte à Avaliação Formativa]
+
 ==== Reusabilidade
 
 - http://ref.scielo.org/3gd7ts[Os objetos educacionais, os metadados e os repositórios na sociedade da informação] - artigo
@@ -10,6 +12,8 @@
 ==== Granularidade
 
 - http://ref.scielo.org/3gd7ts[Os objetos educacionais, os metadados e os repositórios na sociedade da informação] - artigo
+
+- http://repositorium.sdum.uminho.pt/handle/1822/7064[Estudo sobre a utilização e interoperabilidade entre conteúdos de aprendizagem com diferentes granularidades] - http://repositorium.sdum.uminho.pt/bitstream/1822/7064/1/DissFinal.pdf[PDF]
 
 
 ==== Acessibilidade
@@ -29,6 +33,17 @@ Para aprofundar seu estudo você pode consultar:
 - http://pt.wikipedia.org/wiki/Interoperabilidade[Interoperabilidade na Wikipédia]
 
 - http://ref.scielo.org/3gd7ts[Os objetos educacionais, os metadados e os repositórios na sociedade da informação] - artigo
+
+- http://repositorium.sdum.uminho.pt/handle/1822/7064[Estudo sobre a utilização e interoperabilidade entre conteúdos de aprendizagem com diferentes granularidades] - http://repositorium.sdum.uminho.pt/bitstream/1822/7064/1/DissFinal.pdf[PDF]
+
+- http://laclo.org/papers/index.php/laclo/article/viewFile/53/48[Um Estudo Comparativo sobre a Utilização dos Padrões Common Cartridge e SCORM no Ambiente Moodle]
+
+- http://scorm.com/pt/scorm-explicou/[O que é SCORM?]
+
+- http://www.weebls-stuff.com/other-toons/video/salad-fingers.html[Salad Finger] - Animação em flash para você testar no seu celular a interoperabilidade do flash
+
+- https://www.winehq.org/about/[Executando aplicações feitas para o
+  Windows no Linux através do wine] -- aumentando a interoperabilidade.
 
 - http://www.governoeletronico.gov.br/interoperabilidade[O que é Interoperabilidade?] - governoeletronico
 
