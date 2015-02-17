@@ -1,0 +1,10 @@
+= Diversos links =
+
+- http://www.if.ufrgs.br/mpef/4eeefis/apresentacoes/nelson_studart.pdf[Uso e avaliação dos objetos de aprendizagem no ensino de Física]
+
+- http://laclo2011.seciu.edu.uy/publicacion/laclo/laclo2011_submission_68.pdf[Criação de Objetos de Aprendizagem baseados em infográficos]
+
+- http://www.brapci.inf.br/article.php?dd0=0000015770&dd90=4149d18bed[Políticas de formatos de arquivos para objetos de aprendizagem: preservação digital no saber tecnologias educacionais e sociais]
+
+
+http://enancib2014.eci.ufmg.br/documentos/anais/anais-gt8[Encontro Nacional de Pesquisa em Ciência da Informação: além das nuvens, expandindo as fronteiras da Ciência da Informação] - ver o artigo "Políticas de formatos de arquivos para objetos de aprendizagem: preservação digital no saber tecnolog ias educacionais e sociais" na página 3998.

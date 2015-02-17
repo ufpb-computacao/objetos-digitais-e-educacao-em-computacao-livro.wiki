@@ -23,8 +23,33 @@
 
 ==== Durabilidade
 
+http://periodicos.ufpb.br/ojs/index.php/biblio/article/download/7532/5516[Preservação da informação em objetos digitais]
+
 - http://ref.scielo.org/3gd7ts[Os objetos educacionais, os metadados e os repositórios na sociedade da informação] - artigo
 
+- http://www.tse.jus.br/tempsites/seminario-gestao-eletronica-documentos/arquivos/pdfa-doutor-Joao-lima.pdf[Preservação de Documentos Digitais utilizando o formato PDF/A: ISO 19005]
+
+- http://www.oabrj.org.br/noticia/87718-pje-jt-peticoes-devem-ser-salvas-no-formato-pdf-a-[PJe-JT: petições devem ser salvas no formato PDF-A]
+
+- http://www.liber.ufpe.br/ctcm/anais/anais_ctcm/3_Desafios_unicamp.pdf[Desafios e estratégias para a preservação a longo prazo de documentos arquivísticos digitais da UNICAMP]
+
+- http://www.siarq.unicamp.br/siarq/images/siarq/destaques/padroes_formatos_docs_digitais.pdf[Padrões de formatos de documentos digitais adotados pelo arquivo permanente do sistema de arquivos da unicamp para preservação e acesso]
+
+- http://enancib2014.eci.ufmg.br/documentos/anais/anais-gt8[Encontro Nacional de Pesquisa em Ciência da Informação: além das nuvens, expandindo as fronteiras da Ciência da Informação] - ver o artigo "Políticas de formatos de arquivos para objetos de aprendizagem: preservação digital no saber tecnologias educacionais e sociais" na página 3998.
+
+- http://sobre.arquivo.pt/colaboracoes/recomendacoes-para-autores-de-sitios-web/formatos-adequados-para-preservacao[Formatos adequados para preservação
+
+- http://www.techrepublic.com/blog/10-things/10-things-you-should-know-about-long-term-data-archiving/[10 things you should know about long-term data archiving]
+
+- http://libraries.mit.edu/data-management/store/formats/[File formats for long-term access]
+
+- https://www.nationalarchives.gov.uk/documents/selecting-file-formats.pdf[Selecting File Formats for Long-Term Preservation ]
+
+- http://pt.wikipedia.org/wiki/Vorbis[Vorbis na wikipedia]
+
+- http://pt.wikipedia.org/wiki/MP3[MP3 na wikipedia]
+
+- http://en.wikipedia.org/wiki/RealAudio[Real Audio na Wikipedia]
 
 ==== Interoperabilidade
 
