@@ -18,12 +18,25 @@
 
 ==== Acessibilidade
 
+- http://pead.ucpel.tche.br/revistas/index.php/colabora/article/download/153/131[Desenvolvimento Acessível de Objetos de Aprendizagem]
+
 - http://ref.scielo.org/3gd7ts[Os objetos educacionais, os metadados e os repositórios na sociedade da informação] - artigo
 
+- https://gnutips.wordpress.com/2010/08/10/view-image-file-metadata-from-the-command-line/[View Image File Metadata From the Command Line]
+
+- http://owl.phy.queensu.ca/~phil/exiftool/index.html[ExifTool is a platform-independent Perl library plus a command-line application for reading, writing and editing meta information in a wide variety of files.]
+
+- http://en.wikipedia.org/wiki/Comparison_of_metadata_editors[Comparison of metadata editors]
+
+- http://www.ifets.info/journals/9_4/2.pdf[Automatically Producing Accessible Learning Objects]
+
+- http://www.researchinlearningtechnology.net/index.php/rlt/article/view/10938[Accessibility and adaptability of learning objects: responding to metadata, learning patterns and profiles of needs and preferences]
+
+- http://www.esvial.org/wp-content/files/StudyLO_KarhuBataneroOton.pdf[A Study on the Standards Related to Learning Objects]
 
 ==== Durabilidade
 
-http://periodicos.ufpb.br/ojs/index.php/biblio/article/download/7532/5516[Preservação da informação em objetos digitais]
+- http://periodicos.ufpb.br/ojs/index.php/biblio/article/download/7532/5516[Preservação da informação em objetos digitais]
 
 - http://ref.scielo.org/3gd7ts[Os objetos educacionais, os metadados e os repositórios na sociedade da informação] - artigo
 
