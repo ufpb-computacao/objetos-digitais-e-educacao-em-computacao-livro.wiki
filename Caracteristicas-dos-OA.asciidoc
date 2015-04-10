@@ -63,6 +63,7 @@
 - http://pt.wikipedia.org/wiki/MP3[MP3 na wikipedia]
 
 - http://en.wikipedia.org/wiki/RealAudio[Real Audio na Wikipedia]
+- http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=4604016[Artigo sobre como planejar os metadados para preservação a longo prazo]
 
 ==== Interoperabilidade
 
